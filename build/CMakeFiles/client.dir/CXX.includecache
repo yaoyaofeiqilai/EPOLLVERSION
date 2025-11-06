@@ -1,0 +1,40 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/yaoyao/code/epollserverVersion2/client.cpp
+mysocket.hpp
+/home/yaoyao/code/epollserverVersion2/mysocket.hpp
+
+/home/yaoyao/code/epollserverVersion2/mysocket.hpp
+arpa/inet.h
+-
+unistd.h
+-
+iostream
+-
+string
+-
+sys/epoll.h
+-
+sys/errno.h
+-
+fcntl.h
+-
+cstring
+-
+thread
+-
+chrono
+-
+fstream
+-
+unordered_map
+-
+memory
+-
+
